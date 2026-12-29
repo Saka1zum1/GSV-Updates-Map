@@ -1,0 +1,80 @@
+@import './review-scenes.css';
+@import './review-data.css';
+@import './review-cover.css';
+
+@font-face {
+  font-family: 'TwemojiCountryFlags';
+  src: url("https://cdn.jsdelivr.net/npm/country-flag-emoji-polyfill@0.1/dist/TwemojiCountryFlags.woff2") format("woff2");
+}
+.yr-flag { font-family: TwemojiCountryFlags, sans-serif; font-size:1.65rem; line-height:1; flex-shrink:0; }
+
+html:has(.yr) { scroll-behavior:smooth; scroll-padding-top:0; scroll-snap-type:y mandatory; }
+body:has(.yr dialog[open]) { overflow:hidden; }
+.yr {
+  --night:#092628; --paper:#f6f3e8; --sun:#ffce77; --rust:#a43c1c; --teal:#155d56;
+  --side:max(5vw, (100vw - 1320px)/2); --ease:cubic-bezier(.22,.72,.19,1);
+  background:var(--night); color:var(--paper); font:400 15px/1.45 'DM Sans Variable',sans-serif;
+  min-height:100svh; overflow:clip; text-wrap:pretty; isolation:isolate;
+}
+.yr > section:not(#crossings) {
+  height:100svh; min-height:100svh; max-height:100svh; overflow:hidden;
+  scroll-snap-align:start; box-sizing:border-box;
+}
+.yr-scene {
+  overflow:hidden; scroll-snap-align:start; box-sizing:border-box;
+}
+.yr ::selection { color:var(--night); background:var(--sun); }
+.yr .yr-paper { background:var(--paper); color:var(--night); }
+.yr :is(a,button,summary,select) { cursor:pointer; transition:color .22s, background .3s, transform .35s var(--ease), border-color .25s; }
+.yr :focus-visible { outline:3px solid #49adea; outline-offset:4px; }
+.yr :is(h1,h2,h3) { font-weight:570; line-height:1; letter-spacing:-.063em; text-wrap:balance; }
+.yr h2 { font-size:clamp(2.1rem,4.1vw,3.5rem); }
+.yr h3 { font-size:clamp(1.45rem,2.2vw,2.1rem); }
+.yr em { font:italic 390 1em/1 'Fraunces Variable',Georgia,serif; letter-spacing:-.065em; color:var(--sun); }
+.yr .yr-paper em,.yr .yr-pulse em { color:var(--teal); }
+.yr p { margin:.65em 0; max-width:62ch; }
+.yr small { display:block; font-size:13px; opacity:.82; line-height:1.4; }
+.yr-label,.yr-coordinate,.yr-cover-foot,.yr-sources,.yr-stations,.yr-menu {
+  font:600 11px/1.4 'DM Sans Variable',sans-serif; letter-spacing:.12em; text-transform:uppercase;
+}
+.yr-label { color:var(--sun); margin-bottom:12px; }
+:is(.yr-paper,.yr-pulse) .yr-label { color:var(--rust); }
+.yr-pad { padding:74px var(--side) 22px; }
+.yr-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:4.5vw; height:100%; }
+.yr-spread,.yr-header,.yr-actions,.yr-cover-foot,.yr-sources,.yr-choices,.yr-stations { display:flex; align-items:center; gap:14px; }
+.yr-spread,.yr-cover-foot,.yr-header { justify-content:space-between; }
+.yr :is(.yr-brand,.yr-circle,.yr-cta,.yr-menu,.yr-link,.yr-sources a) { display:inline-flex; align-items:center; justify-content:center; gap:9px; }
+.yr .yr-circle { width:44px; height:44px; flex-shrink:0; border:1px solid #ffffff65; border-radius:50%; }
+.yr .yr-circle:hover { background:#ffffff29; transform:scale(1.06); }
+.yr .yr-circle:active,.yr .yr-cta:active { transform:scale(.96); }
+.yr .yr-cta { padding:16px 23px 16px 28px; gap:24px; background:var(--sun); color:var(--night); border-radius:40px; font-size:16px; font-weight:700; }
+.yr .yr-cta:hover { background:#ffdfa5; transform:translateY(-3px); }
+.yr-cta svg { transition:transform .4s var(--ease); }
+.yr-cta:hover svg { transform:translateY(4px); }
+.yr .yr-link { font-weight:600; border-bottom:1px solid; padding:6px 0; }
+.yr .yr-link:hover { color:var(--sun); }
+.yr .yr-paper .yr-link:hover { color:var(--rust); }
+.yr .yr-paper .yr-link { font-size:15px; }
+@supports (animation-timeline:view()) {
+  .yr-scene .yr-photo>img {
+    animation:yr-arrive linear both;
+    animation-timeline:view();
+    animation-range:entry 0% entry 100%;
+  }
+  @keyframes yr-arrive { from { scale:1.12; } to { scale:1; } }
+}
+@keyframes yr-enter { from { opacity:0; transform:translateY(25px) } }
+.yr-enter,.yr-visible,.yr dialog[open] { animation:yr-enter .72s var(--ease) both; }
+@media(max-width:900px) {
+  .yr { font-size:14px; --side:5vw; }
+  .yr-grid { grid-template-columns:minmax(0,1fr); gap:12px; align-content:start; }
+  .yr h2 { font-size:clamp(26px,7.4vw,38px); }
+  .yr-pad { padding:76px var(--side) 14px; }
+  .yr-label { font-size:10px; margin-bottom:8px; }
+  .yr > section:not(#crossings), .yr-scene { overflow-x:hidden; overflow-y:auto; }
+  #opening { overflow:hidden; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html:has(.yr) { scroll-behavior:auto; }
+  .yr *, .yr *::before, .yr *::after { animation:none!important; transition:none!important; }
+}

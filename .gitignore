@@ -94,3 +94,4 @@ jspm_packages/
 
 # Local Netlify folder
 .netlify
+/src/content/year-in-review/2026/raw

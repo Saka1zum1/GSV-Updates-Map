@@ -14,7 +14,10 @@
     "@deck.gl/core": "^9.1.14",
     "@deck.gl/layers": "^9.1.14",
     "@deck.gl/react": "^9.1.14",
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/fraunces": "^6.0.2",
     "air-datepicker": "^3.5.3",
+    "d3-geo": "^3.1.2",
     "deck.gl": "^9.1.14",
     "dotenv": "^17.2.1",
     "leaflet": "^1.9.4",
@@ -23,7 +26,8 @@
     "leaflet.heat": "^0.2.0",
     "leaflet.markercluster": "^1.5.3",
     "lucide-react": "^0.263.1",
-    "mysql2": "^3.23.1",
+    "mysql2": "^3.9.7",
+    "netlify": "^27.31.0",
     "node-fetch": "^3.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -31,7 +35,9 @@
     "react-icons": "^5.5.0",
     "react-leaflet": "^4.2.1",
     "react-router-dom": "^7.10.1",
-    "recharts": "^3.2.1"
+    "recharts": "^3.2.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   },
   "devDependencies": {
     "@netlify/functions": "^2.0.0",

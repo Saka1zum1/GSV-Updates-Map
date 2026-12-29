@@ -1,0 +1,47 @@
+[
+  {
+    "id": "georgia",
+    "file": "georgia.webp",
+    "caption": "Georgian Military Road at Krestovy Pass, Georgia",
+    "author": "Alexxx1979",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Georgian_Military_Road_Krestovy_pass_IMG_8682_1920.jpg"
+  },
+  {
+    "id": "balkans",
+    "file": "balkans.webp",
+    "caption": "Rugova Canyon, Kosovo",
+    "author": "Otaulant",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Rugova_Canyon.jpg"
+  },
+  {
+    "id": "north",
+    "file": "north.webp",
+    "caption": "Dempster Highway in the Richardson Mountains, Yukon, Canada",
+    "author": "Pierre Racine (PierreWiki)",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Dempsterhighway.jpg#Licensing",
+    "url": "https://commons.wikimedia.org/wiki/File:Dempsterhighway.jpg"
+  },
+  {
+    "id": "uruguay",
+    "file": "uruguay.webp",
+    "caption": "Sunset over Pocitos, Montevideo, Uruguay",
+    "author": "Intendencia de Montevideo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Pocitos,_Montevideo,_Uruguay.jpg"
+  },
+  {
+    "id": "laos",
+    "file": "laos.webp",
+    "caption": "Mount Phou Si from the Mekong, Luang Prabang, Laos",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Mount_Phou_Si_from_the_Mekong.jpg"
+  }
+]

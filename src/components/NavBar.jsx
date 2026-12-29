@@ -93,18 +93,18 @@ const TopNavBar = ({
                         <Calendar size={18} />
                     </button>
 
-                    {/* Annual Report Button - Mobile */}
-                    {/* <button
+                    {/* Community Year in Review - Mobile */}
+                    <button
                         onClick={onOpenYearInReview}
                         disabled={yearInReviewLoading}
                         className={`flex items-center justify-center w-8 h-8 rounded-lg transition-all duration-200
-                            bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 
+                            bg-gradient-to-r from-emerald-700 to-teal-600 hover:from-emerald-800 hover:to-teal-700
                             text-white shadow-md hover:shadow-lg border border-transparent
                             ${yearInReviewLoading ? 'opacity-50 cursor-wait' : ''}`}
-                        title="2025 Wrapped"
+                        title="2026 Year in Review"
                     >
                         {yearInReviewLoading ? <Loader2 size={18} className="animate-spin" /> : <Award size={18} />}
-                    </button>*/}
+                    </button>
 
                     <button
                         onClick={() => {
@@ -172,7 +172,7 @@ const TopNavBar = ({
                             bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 
                             text-white shadow-md hover:shadow-lg border border-transparent
                             ${yearInReviewLoading ? 'opacity-50 cursor-wait' : ''}`}
-                        title="Year in Review"
+                        title="2026 Year in Review"
                     >
                         {yearInReviewLoading ? <Loader2 size={18} className="animate-spin" /> : <Award size={18} />}
                     </button>
@@ -215,7 +215,7 @@ const TopNavBar = ({
                                 className={`flex items-center space-x-1 lg:space-x-2 px-2 lg:px-3 py-2 text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 
                                      rounded-lg transition-colors text-sm font-medium border border-transparent
                                     ${yearInReviewLoading ? 'opacity-50 cursor-wait' : ''}`}
-                                title={`View Your 2025 Wrapped`}
+                                title="2026 Year in Review"
                             >
                                 {yearInReviewLoading ? <Loader2 size={20} className="animate-spin" /> : <Award size={20} />}
                             </button>
@@ -414,6 +414,17 @@ const TopNavBar = ({
                                     style={{ backgroundColor: colorOptions[colorPreference] }}
                                 />
                                 <span>Color Scheme</span>
+                            </button>
+
+                            <button
+                                onClick={() => {
+                                    onOpenYearInReview();
+                                    setShowMobileMenu(false);
+                                }}
+                                className="mobile-menu-btn"
+                            >
+                                <Award size={18} />
+                                <span>Year in Review</span>
                             </button>
 
                             <button

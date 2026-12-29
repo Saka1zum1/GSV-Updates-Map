@@ -1,4 +1,5 @@
 import React, { useCallback, useState, useMemo, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import usePersistentState from './hooks/usePersistentState.js';
 import MapContainer from './components/MapContainer.jsx';
 import TopNavBar from './components/NavBar.jsx';
@@ -22,6 +23,7 @@ import {
 import { MIN_DATA_THRESHOLD } from './types/annualReport.js';
 
 function App() {
+    const navigate = useNavigate();
     const {
         filteredData,
         countries,
@@ -61,8 +63,13 @@ function App() {
     const [reportGenerationLoading, setReportGenerationLoading] = useState(false);
     const [discordUserAuthed, setDiscordUserAuthed] = useState(null); // Cache for authed user without report
 
-    // Handle Year in Review button click - check auth state
-    const handleOpenYearInReview = useCallback(async () => {
+    // Community Year in Review is public and identical for every visitor.
+    const handleOpenYearInReview = useCallback(() => {
+        navigate('/year-in-review/2026');
+    }, [navigate]);
+
+    // Personal Wrapped flow is retained but no longer opened from the map nav.
+    const handleOpenPersonalWrapped = useCallback(async () => {
         // State 1: Already have report, just open modal
         if (yearInReviewUser && yearInReviewReport) {
             setShowYearInReview(true);
@@ -180,7 +187,7 @@ function App() {
                 sessionStorage.removeItem('yir_user_initiated');
             }
 
-            handleOpenYearInReview();
+            handleOpenPersonalWrapped();
         }
     // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);

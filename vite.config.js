@@ -8,5 +8,13 @@ export default defineConfig({
         outDir: 'dist',
         assetsDir: 'assets'
     },
+    server: {
+        host: "0.0.0.0",
+        port: 5173,
+        fs: {
+            // Keep local source extracts out of the dev server, including on the LAN.
+            deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/year-in-review/*/raw/**']
+        }
+    },
     publicDir: 'public'
 })

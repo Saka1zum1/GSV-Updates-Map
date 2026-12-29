@@ -1,0 +1,60 @@
+.yr-header { position:fixed; inset:0 0 auto; padding:22px 4%; z-index:10; color:white; background:linear-gradient(#03181b80,transparent); transition:padding .35s, background-color .35s; }
+.yr-header.yr-solid { padding-block:10px; background:#072022; }
+.yr-header::after { content:''; position:absolute; inset:auto 0 0; height:2px; background:var(--sun); transform-origin:left; transform:scaleX(var(--read,0)); }
+.yr-brand { font-size:21px; font-weight:750; letter-spacing:-.05em; }
+.yr-brand img { width:34px; height:34px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+.yr .yr-actions { gap:9px; }
+.yr-menu { position:absolute; left:50%; transform:translateX(-50%); padding:12px; }
+.yr-menu:hover,.yr-brand:hover { color:var(--sun); }
+.yr-header output { position:absolute; right:4%; top:100%; background:var(--paper); color:var(--night); padding:10px 20px; max-width:88vw; overflow-wrap:anywhere; }
+.yr dialog { margin:auto; background:var(--night); color:var(--paper); max-height:92dvh; max-width:94vw; }
+.yr dialog::backdrop { background:rgba(3,19,21,.86); backdrop-filter:blur(10px); }
+.yr-index { padding:clamp(20px,4vw,56px); width:620px; }
+.yr .yr-index .yr-label { margin:0; }
+.yr-index>a { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #ffffff30; padding:14px 0; font-size:clamp(20px,3.8vh,30px); letter-spacing:-.04em; }
+.yr-index>a:hover,.yr-index>a[aria-current] { color:var(--sun); padding-left:6px; }
+.yr-cover { height:100svh; min-height:100svh; position:relative; display:flex; align-items:center; padding:88px var(--side) 64px; isolation:isolate; overflow:hidden; }
+.yr-mountains,.yr-cover::after,.yr-mountains>* { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.yr-mountains { z-index:-2; transform:translateY(var(--shift,0)); }
+.yr-mountains>* { animation:yr-in 2s var(--ease) both; }
+.yr-cover::after { content:''; z-index:-1; background:linear-gradient(0deg,#021719eb,transparent 26%),linear-gradient(90deg,#031e23c9,#04202673 43%,transparent 74%); }
+.yr-mountains path { fill:none; stroke:#ffe6a6; stroke-width:2; stroke-dasharray:1; animation:yr-trace 2.2s var(--ease) both; }
+.yr-mountains circle { fill:#ffdf94; }
+.yr-mountains circle:last-child { fill:none; stroke:white; transform-origin:638px 221px; animation:yr-ring 2.4s ease-out 2s 2; }
+.yr-title .yr-label { display:flex; align-items:center; gap:14px; font-size:13px; letter-spacing:.18em; }
+.yr-title .yr-label span { width:46px; height:1px; background:currentColor; }
+.yr-title h1 { font-size:clamp(52px,min(8vw,13vh),112px); line-height:.94; }
+.yr-title p { font-size:clamp(16px,1.25vw,21px); margin-block:18px; }
+.yr-title>* { animation:yr-enter .85s var(--ease) both; }
+.yr-title h1 { animation-delay:.08s; }
+.yr-title p { animation-delay:.18s; }
+.yr-title .yr-cta { animation-delay:.26s; }
+.yr-cover-foot { position:absolute; inset:auto 4% 26px; color:#ffffffdc; }
+.yr .yr-cover-foot { font-size:11px; }
+@keyframes yr-in { from { transform:scale(1.09); } }
+@keyframes yr-trace { from { stroke-dashoffset:1; } }
+@keyframes yr-ring { to { transform:scale(2.5); opacity:0; } }
+@media(max-aspect-ratio:1/1) {
+  .yr-mountains img { object-position:68% center; }
+  .yr-mountains svg { display:none; }
+  .yr-cover::after { background:linear-gradient(0deg,#031b1dee, #041b1f80 60%,#041b1f1c); }
+  .yr-cover { align-items:flex-end; }
+}
+@media(max-width:740px) {
+  .yr .yr-header { padding:12px 4%; gap:0; }
+  .yr .yr-menu { position:static; transform:none; font-size:0; padding:10px; margin-right:auto; gap:0; }
+  .yr .yr-menu span { display:none; }
+  .yr-menu svg { width:24px; height:24px; }
+  .yr .yr-brand { font-size:18px; gap:8px; }
+  .yr-brand img { width:28px; height:28px; }
+  .yr-title h1 { font-size:15.7vw; }
+  .yr-title .yr-label { font-size:10px; gap:9px; letter-spacing:.1em; }
+  .yr-title p { font-size:16px; max-width:32ch; }
+  .yr .yr-cover-foot { font-size:9px; letter-spacing:.06em; align-items:end; }
+  .yr-cover-foot span { text-align:right; }
+}
+@media(max-width:355px) {
+  .yr .yr-brand { font-size:16px; }
+  .yr-brand img { width:24px; height:24px; }
+  .yr .yr-actions { gap:4px; }
+}
