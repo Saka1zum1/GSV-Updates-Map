@@ -1,3 +1,5 @@
+import L from 'leaflet';
+
 export const searchResultIcon = L.divIcon({
     className: 'search-location-marker',
     html: `

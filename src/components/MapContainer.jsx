@@ -1,5 +1,9 @@
 import { useEffect, useRef } from 'react';
 import L from 'leaflet';
+// leaflet.draw and some legacy plugins expect a global Leaflet namespace.
+if (typeof window !== 'undefined') {
+    window.L = L;
+}
 import 'leaflet/dist/leaflet.css';
 import 'leaflet.markercluster/dist/MarkerCluster.css';
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
