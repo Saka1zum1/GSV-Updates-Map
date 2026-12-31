@@ -1,0 +1,122 @@
+[
+  {
+    "id": "georgia-ushba",
+    "file": "georgia-ushba.webp",
+    "place": "Ushba, Georgia",
+    "caption": "Ushba with the eponymous glacier, Georgia",
+    "author": "Деан Лазаревски",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Ushba_with_the_eponymous_glacier.jpg"
+  },
+  {
+    "id": "georgia-chaukhi",
+    "file": "georgia-chaukhi.webp",
+    "place": "Juta Valley, Georgia",
+    "caption": "Chaukhi Mountain and Tina Lake, Juta Valley, Georgia",
+    "author": "Boris Kuznetsov",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Chaukhi_Mountain_%26_Tina_Lake,_Juta_Valley,_Mtskheta-Mtianeti,_Georgia.jpg"
+  },
+  {
+    "id": "georgia-gergeti",
+    "file": "georgia-gergeti.webp",
+    "place": "Gergeti, Georgia",
+    "caption": "Mountain pasture below Gergeti Trinity Church, Georgia",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Gergeti_Trinity_Church,_Mountain_pasture,_Georgia.jpg"
+  },
+  {
+    "id": "georgia-grdzeli",
+    "file": "georgia-grdzeli.webp",
+    "place": "Lagodekhi, Georgia",
+    "caption": "Lake Grdzeli, Lagodekhi Protected Area, Georgia",
+    "author": "Giorgi Balakhadze",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Lake_Grdzeli,_Lagodekhi_Protected_Area,_Georgia.jpg"
+  },
+  {
+    "id": "kosovo-accursed",
+    "file": "kosovo-accursed.webp",
+    "place": "Accursed Mountains, Kosovo",
+    "caption": "Accursed Mountains on the western border of Kosovo",
+    "author": "SUHEJLO",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Accursed_Mountains_in_the_West_part_of_Kosovo_(Albania,_Montenegro_and_Kosovo).jpg"
+  },
+  {
+    "id": "kosovo-rugova",
+    "file": "kosovo-rugova.webp",
+    "place": "Rugova Canyon, Kosovo",
+    "caption": "Rugova Canyon near Peja, Kosovo",
+    "author": "SUHEJLO",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Rugova_Canyon_%E2%80%93_Peja,_Kosovo.jpg"
+  },
+  {
+    "id": "uruguay-cuervos",
+    "file": "uruguay-cuervos.webp",
+    "place": "Quebrada de los Cuervos, Uruguay",
+    "caption": "Quebrada de los Cuervos, Treinta y Tres, Uruguay",
+    "author": "LauraGentini",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Quebrada_de_los_Cuervos.jpg"
+  },
+  {
+    "id": "uruguay-polonio",
+    "file": "uruguay-polonio.webp",
+    "place": "Cabo Polonio, Uruguay",
+    "caption": "Cabo Polonio National Park, Rocha, Uruguay",
+    "author": "MaiSosa",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Cabo_Polonio_(1).JPG"
+  },
+  {
+    "id": "iom-calf",
+    "file": "iom-calf.webp",
+    "place": "Calf of Man, Isle of Man",
+    "caption": "Looking towards the Calf of Man from near Cregneash",
+    "author": "Frank Schuengel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Isle_of_Man_Landscape.jpg"
+  },
+  {
+    "id": "iom-spanish",
+    "file": "iom-spanish.webp",
+    "place": "Spanish Head, Isle of Man",
+    "caption": "Spanish Head, Isle of Man",
+    "author": "Alexey Komarov",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Spanish_Head,_Isle_of_Man,_May,_2017.jpg"
+  },
+  {
+    "id": "ghana-afadjato",
+    "file": "ghana-afadjato.webp",
+    "place": "Mount Afadjato, Ghana",
+    "caption": "Landscape view on Mount Afadjato, Ghana",
+    "author": "Treysam",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Beautiful_Landscape_view_on_the_Afadjato_Mountain_in_Ghana.jpg"
+  },
+  {
+    "id": "ghana-mole",
+    "file": "ghana-mole.webp",
+    "place": "Mole National Park, Ghana",
+    "caption": "Horizon view of Mole National Park, Ghana",
+    "author": "Dieu-Donné Gameli",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Horizon_view_of_Mole_National_Park.JPG"
+  }
+]

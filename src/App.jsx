@@ -181,6 +181,26 @@ function App() {
     useEffect(() => {
         const token = parseAccessTokenFromHash();
         if (token && !yearInReviewLoading && !yearInReviewUser) {
+            const returnTo = sessionStorage.getItem('yir_return_to');
+            if (returnTo && returnTo.startsWith('/year-in-review/')) {
+                clearAccessTokenFromUrl();
+                fetchDiscordUser(token)
+                    .then(discordUser => {
+                        try {
+                            sessionStorage.setItem('yir_authed_user', JSON.stringify(discordUser));
+                        } catch (e) {
+                            console.warn('Could not cache authed user:', e);
+                        }
+                        sessionStorage.removeItem('yir_return_to');
+                        navigate(returnTo);
+                    })
+                    .catch(err => {
+                        console.error('Discord auth error:', err);
+                        setYearInReviewError('Failed to authenticate with Discord. Please try again.');
+                    });
+                return;
+            }
+
             const userInitiated = sessionStorage.getItem('yir_user_initiated') === 'true';
             if (userInitiated) {
                 setCanAutoplayMusic(true);

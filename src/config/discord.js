@@ -1,22 +1,29 @@
 /**
- * Determine the correct redirect URI based on current environment
+ * Discord OAuth redirect URI — must match an entry in the Discord Developer Portal exactly.
+ * In the browser we use the current origin (e.g. localhost:5173 or a LAN IP on :5173).
+ * Set VITE_DISCORD_REDIRECT_URI only when the built app must use a fixed URL (optional).
  */
+const normalizeRedirectUri = (value) => {
+    if (!value || typeof value !== 'string') return null;
+    try {
+        const url = new URL(value.trim());
+        return `${url.protocol}//${url.host}${url.pathname === '/' ? '' : url.pathname}`;
+    } catch {
+        return value.trim().replace(/\/$/, '');
+    }
+};
+
 const getRedirectUri = () => {
-    // If explicitly set in environment, use it
-    if (import.meta.env.VITE_DISCORD_REDIRECT_URI) {
-        return import.meta.env.VITE_DISCORD_REDIRECT_URI;
+    const fromEnv = normalizeRedirectUri(import.meta.env.VITE_DISCORD_REDIRECT_URI);
+
+    if (typeof window !== 'undefined' && window.location?.origin) {
+        if (import.meta.env.PROD && fromEnv) {
+            return fromEnv;
+        }
+        return window.location.origin;
     }
 
-    // Auto-detect based on current location
-    const origin = window.location.origin;
-    
-    // For localhost/127.0.0.1 development, always use http://localhost:8888 (Netlify Dev)
-    if (origin.includes('localhost') || origin.includes('127.0.0.1')) {
-        return 'http://localhost:8888';
-    }
-    
-    // For production, use the current origin (main page)
-    return origin;
+    return fromEnv || 'http://localhost:5173';
 };
 
 export const DISCORD_CONFIG = {
@@ -29,23 +36,23 @@ export const DISCORD_CONFIG = {
         );
         return 'YOUR_DISCORD_CLIENT_ID';
     })(),
-    
-    // OAuth2 Redirect URI - Automatically determined based on environment
-    REDIRECT_URI: getRedirectUri(),
-    
+
+    get REDIRECT_URI() {
+        return getRedirectUri();
+    },
+
     // OAuth2 Scopes - "identify" is sufficient to get user ID and username
     SCOPES: ['identify'],
-    
+
     // Discord API endpoints
     API_ENDPOINTS: {
         AUTHORIZE: 'https://discord.com/api/oauth2/authorize',
         USER_INFO: 'https://discord.com/api/users/@me'
     },
-    
+
     // Response type for Implicit Grant Flow
     RESPONSE_TYPE: 'token',
-    
-    // Pre-computed Authorization URL
+
     get AUTH_URL() {
         const params = new URLSearchParams({
             client_id: this.CLIENT_ID,
@@ -68,7 +75,7 @@ export function getAuthorizationUrl() {
         response_type: DISCORD_CONFIG.RESPONSE_TYPE,
         scope: DISCORD_CONFIG.SCOPES.join(' ')
     });
-    
+
     return `${DISCORD_CONFIG.API_ENDPOINTS.AUTHORIZE}?${params.toString()}`;
 }
 

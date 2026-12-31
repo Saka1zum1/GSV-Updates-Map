@@ -3,7 +3,7 @@ import { geoGraticule10, geoOrthographic, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
 import earth from 'world-atlas/land-110m.json';
 import { ArrowUpRight, ChevronLeft, ChevronRight, RotateCcw } from 'lucide-react';
-import { getFlagEmoji } from '../../utils/constants';
+import { getFlagEmoji } from '../../utils/flagEmoji.js';
 import { Choices, Count, countryName, dateLabel, format, percent, reducedMotion } from './Elements';
 
 const land = feature(earth, earth.objects.land);

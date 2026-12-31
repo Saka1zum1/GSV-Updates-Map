@@ -108,6 +108,7 @@ export function Horizon({ report }) {
       <p>Thank you to everyone who posted, pinpointed, or checked an old date.</p>
       <h2>See you <em>on the map.</em></h2>
       <a className="yr-cta" href="/">Explore the live map <ArrowUpRight /></a>
+      <a className="yr-link" href="/year-in-review/2026/me">Your 2026 Wrapped</a>
       <a href="#notes" className="yr-link">Sources & methods <ArrowDown size={17} /></a>
     </div>
   </section>;

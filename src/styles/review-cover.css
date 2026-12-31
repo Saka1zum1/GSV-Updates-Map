@@ -31,6 +31,11 @@
 .yr-title .yr-cta { animation-delay:.26s; }
 .yr-cover-foot { position:absolute; inset:auto 4% 26px; color:#ffffffdc; }
 .yr .yr-cover-foot { font-size:11px; }
+.yr .yr-cover-me {
+  color:#fff; font-weight:650; letter-spacing:.08em; text-transform:uppercase;
+  border-bottom:1px solid #ffffff88; padding:4px 0;
+}
+.yr .yr-cover-me:hover { color:var(--sun); border-color:var(--sun); }
 @keyframes yr-in { from { transform:scale(1.09); } }
 @keyframes yr-trace { from { stroke-dashoffset:1; } }
 @keyframes yr-ring { to { transform:scale(2.5); opacity:0; } }
@@ -50,8 +55,10 @@
   .yr-title h1 { font-size:15.7vw; }
   .yr-title .yr-label { font-size:10px; gap:9px; letter-spacing:.1em; }
   .yr-title p { font-size:16px; max-width:32ch; }
-  .yr .yr-cover-foot { font-size:9px; letter-spacing:.06em; align-items:end; }
-  .yr-cover-foot span { text-align:right; }
+  .yr-cover { padding-bottom:96px; }
+  .yr .yr-cover-foot { font-size:9px; letter-spacing:.06em; align-items:flex-start; flex-direction:column; gap:6px; }
+  .yr-cover-foot span { text-align:left; }
+  .yr .yr-cover-me { letter-spacing:.1em; }
 }
 @media(max-width:355px) {
   .yr .yr-brand { font-size:16px; }

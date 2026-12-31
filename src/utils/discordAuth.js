@@ -49,9 +49,8 @@ export async function fetchDiscordUser(accessToken) {
  */
 export async function loadAnnualReportData(userId, year = 2025, type = null) {
     try {
-        // Determine the correct base URL based on environment
-        const isDevelopment = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-        const baseUrl = isDevelopment ? 'http://localhost:8888' : '';
+        // Same-origin: production Netlify, Netlify Dev (:8888), or Vite proxy in dev
+        const baseUrl = '';
         
         let url = `${baseUrl}/.netlify/functions/getAnnualReport?userId=${encodeURIComponent(userId)}&year=${year}`;
         if (type) {

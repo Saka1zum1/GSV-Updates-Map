@@ -47,6 +47,47 @@ body:has(.yr dialog[open]) { overflow:hidden; }
 .yr .yr-circle { width:44px; height:44px; flex-shrink:0; border:1px solid #ffffff65; border-radius:50%; }
 .yr .yr-circle:hover { background:#ffffff29; transform:scale(1.06); }
 .yr .yr-circle:active,.yr .yr-cta:active { transform:scale(.96); }
+.yr-actions .yr-music-inline {
+  position: static !important;
+  top: auto !important; left: auto !important;
+}
+.yr-actions .yr-music-inline > .relative { position: relative; }
+.yr-actions .yr-music-inline button {
+  width: 44px; height: 44px;
+  border: 1px solid #ffffff65 !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  color: var(--paper) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+.yr-actions .yr-music-inline button:hover {
+  background: #ffffff29 !important;
+  transform: scale(1.06);
+}
+.yr-actions .yr-music-inline .animate-ping { display: none; }
+.yr {
+  --scrollbar-track: #102e30;
+  --scrollbar-thumb: #3d6a66;
+  --scrollbar-thumb-hover: #5a9089;
+}
+.yr :is(.yr-index, #notes) {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+.yr :is(.yr-index, #notes)::-webkit-scrollbar { width: 8px; height: 8px; }
+.yr :is(.yr-index, #notes)::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  border-radius: 999px;
+}
+.yr :is(.yr-index, #notes)::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 999px;
+  border: 2px solid var(--scrollbar-track);
+}
+.yr :is(.yr-index, #notes)::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
 .yr .yr-cta { padding:16px 23px 16px 28px; gap:24px; background:var(--sun); color:var(--night); border-radius:40px; font-size:16px; font-weight:700; }
 .yr .yr-cta:hover { background:#ffdfa5; transform:translateY(-3px); }
 .yr-cta svg { transition:transform .4s var(--ease); }

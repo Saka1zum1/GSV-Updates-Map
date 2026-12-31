@@ -105,7 +105,7 @@ const ReactionsSlide = ({ report, getMonthName }) => {
                                     {formatFastestTime(fastestTime)}
                                 </div>
                                 <div className="text-xxs sm:text-xs md:text-sm text-white/60 leading-tight">
-                                    fastest to 40 reactions
+                                    fastest to peg
                                 </div>
                             </div>
                         )}

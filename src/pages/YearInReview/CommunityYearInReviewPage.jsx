@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowDown, ArrowUp } from 'lucide-react';
 import { sources } from '../../content/year-in-review/2026/editorial';
@@ -29,6 +29,7 @@ function Opening({ report: { totals, meta } }) {
     </div>
     <div className="yr-cover-foot">
         <a href="#notes">Through {dateLabel(meta.through)}, 2026 UTC · {meta.source === 'map' ? 'Mapped posts' : 'Database edition'}</a>
+      <Link className="yr-cover-me" to="/year-in-review/2026/me">Your 2026 Wrapped</Link>
       <span>Cover · AI landscape</span>
     </div>
   </section>;
@@ -64,6 +65,21 @@ function Notes({ report: { meta, totals, time } }) {
 export default function CommunityYearInReviewPage() {
   const { year } = useParams();
   const [report, setReport] = useState(edition);
+  const musicRef = useRef(null);
+
+  useEffect(() => {
+    const start = () => musicRef.current?.play?.();
+    const timer = setTimeout(start, 400);
+    const unlock = () => start();
+    window.addEventListener('pointerdown', unlock, { once: true });
+    window.addEventListener('touchstart', unlock, { once: true, passive: true });
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener('pointerdown', unlock);
+      window.removeEventListener('touchstart', unlock);
+    };
+  }, []);
+
   useEffect(() => {
     const title = document.title;
     document.title = 'The roads between us · VirtualStreets 2026';
@@ -86,7 +102,7 @@ export default function CommunityYearInReviewPage() {
   if (year !== '2026') return <main className="yr yr-pad"><h2>Edition unavailable</h2>
     <Link to="/year-in-review/2026">Open the 2026 review</Link></main>;
   return <main className="yr">
-    <Navigation />
+    <Navigation musicRef={musicRef} />
     <Opening report={report} />
     <Archive report={report} />
     <Crossings report={report} />

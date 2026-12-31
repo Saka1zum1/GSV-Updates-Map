@@ -11,6 +11,13 @@ export default defineConfig({
     server: {
         host: "0.0.0.0",
         port: 5173,
+        proxy: {
+            '/.netlify/functions': {
+                target: process.env.VITE_DEV_FUNCTIONS_TARGET || 'https://updates.virtualstreets.org',
+                changeOrigin: true,
+                secure: true,
+            },
+        },
         fs: {
             // Keep local source extracts out of the dev server, including on the LAN.
             deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/year-in-review/*/raw/**']

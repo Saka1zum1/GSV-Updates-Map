@@ -2,8 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ChevronDown, Map, Share2, X } from 'lucide-react';
 import { chapters } from '../../content/year-in-review/2026/editorial';
+import BackgroundMusicPlayer from '../YearInReview/BackgroundMusicPlayer.jsx';
 
-export default function Navigation() {
+export default function Navigation({ musicRef }) {
   const menu = useRef(null);
   const header = useRef(null);
   const [active, setActive] = useState('opening');
@@ -65,6 +66,12 @@ export default function Navigation() {
       <span>{active === 'opening' ? 'Chapters' : chapters[active]}</span><ChevronDown size={16} />
     </button>
     <div className="yr-actions">
+      <BackgroundMusicPlayer
+        ref={musicRef}
+        className="yr-music-inline"
+        musicUrl="/assets/bg.mp3"
+        autoPlay
+      />
       <button className="yr-circle" onClick={share} aria-label="Share this chapter"><Share2 size={18} /></button>
       <Link to="/" className="yr-circle" aria-label="Return to updates map"><Map size={19} /></Link>
     </div>

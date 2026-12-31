@@ -1,0 +1,80 @@
+{
+  "author_id": "preview",
+  "author_name": "Explorer",
+  "year": 2026,
+  "report_year": 2026,
+  "total_count": 186,
+  "daily_avg": 0.51,
+  "updates": {
+    "count": 142,
+    "rank": 12,
+    "percentile": 91.4,
+    "types": { "newregion": 48, "gen4": 36, "newroad": 22, "smallcam": 18 },
+    "top_types": [
+      { "type": "newregion", "count": 48, "rank": 4 },
+      { "type": "gen4", "count": 36, "rank": 9 },
+      { "type": "newroad", "count": 22, "rank": 7 },
+      { "type": "smallcam", "count": 18, "rank": 11 }
+    ]
+  },
+  "spots": {
+    "count": 44,
+    "rank": 18,
+    "percentile": 84.2,
+    "cameras": { "Gen4": 21, "SmallCam": 14, "Gen4Trekker": 9 },
+    "top_cameras": [
+      { "camera": "Gen4", "count": 21, "rank": 15 },
+      { "camera": "SmallCam", "count": 14, "rank": 8 },
+      { "camera": "Gen4Trekker", "count": 9, "rank": 12 }
+    ]
+  },
+  "geo": {
+    "countries": 17,
+    "regions": 41,
+    "top_countries": {
+      "GE": { "rank": 3, "count": 28 },
+      "XK": { "rank": 2, "count": 24 },
+      "GH": { "rank": 5, "count": 19 },
+      "UY": { "rank": 4, "count": 16 },
+      "IM": { "rank": 1, "count": 12 }
+    },
+    "top_regions": [
+      { "rank": 2, "count": 11, "region": "Kakheti", "country": "GE" },
+      { "rank": 1, "count": 9, "region": "Peja", "country": "XK" },
+      { "rank": 3, "count": 8, "region": "Ashanti", "country": "GH" },
+      { "rank": 4, "count": 7, "region": "Rocha", "country": "UY" }
+    ]
+  },
+  "time": {
+    "peak_hour": 19,
+    "peak_weekday": 5,
+    "peak_month": 7,
+    "busiest_day": "2026-07-29",
+    "busiest_day_count": 23,
+    "most_reacted_day": "2026-06-17",
+    "by_hour": { "8": 4, "9": 6, "11": 8, "12": 11, "13": 9, "16": 12, "17": 18, "18": 22, "19": 31, "20": 24, "21": 16, "22": 9, "23": 6 },
+    "by_month": { "1": 8, "2": 11, "3": 14, "4": 16, "5": 13, "6": 21, "7": 34, "8": 18, "9": 15, "10": 14, "11": 12, "12": 10 },
+    "by_weekday": { "0": 18, "1": 22, "2": 19, "3": 21, "4": 27, "5": 41, "6": 38 }
+  },
+  "streak": {
+    "first_date": "2026-01-18T09:12:00Z",
+    "last_date": "2026-12-20T18:40:00Z",
+    "longest": 9,
+    "current": 0,
+    "active_days": 64,
+    "active_weeks": 31,
+    "active_months": 11
+  },
+  "reactions": {
+    "gold": 2,
+    "diamond": 1,
+    "top_msg_id": "1",
+    "top_msg_count": 46,
+    "fastest_time": 214
+  },
+  "global_stats": {
+    "first_country_report": [{ "country": "GE" }],
+    "top_country_report": [{ "country": "IM", "count": 12 }],
+    "first_country_spot": [{ "country": "XK" }]
+  }
+}
